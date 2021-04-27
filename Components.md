@@ -3,6 +3,7 @@ Components are the individual pieces of hardware which add onto the bus and core
 >A component is likely to follow this general template, but is unlikely to contain all of it:
 >
 ><img src="https://github.com/Martyn1842/TTACC/wiki/images/Template Module.svg" width = 40%>
+>
 ><img src="https://github.com/Martyn1842/TTACC/wiki/images/Template Module.svg" width = 50%>
 
 ***
